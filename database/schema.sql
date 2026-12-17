@@ -61,9 +61,8 @@ INSERT INTO Category (name) VALUES
 ('Силовые тренажеры'), 
 ('Функциональные тренажеры');
 
-INSERT INTO User (name, surname, patronymic, login, passwordHash, userRole) VALUES 
-('Алексей', 'Смирнов', 'Сергеевич', 'admin_gym', 'hash_admin_123', 1),
-('Дмитрий', 'Кузнецов', 'Игоревич', 'd_kuznetsov', 'hash_coach_456', 2);
+INSERT INTO User (userID, name, surname, patronymic, login, passwordHash, userRole) VALUES
+(2, 'Дмитрий', 'Кузнецов', 'Игоревич', 'd_kuznetsov', 'hash_coach_456', 2);
 
 INSERT INTO Inventory (name, inventoryNumber, categoryID, quantity, storagePlace, isUsable, dateAdded, note) VALUES 
 ('Набор гантелей (10-30 кг)', 'GYM-001', 1, 1, 'Зона свободных весов', 1, '2026-09-01 10:00:00', 'Состояние новое'),

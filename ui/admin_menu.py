@@ -14,12 +14,15 @@ def _reports_menu(user) -> None:
         print("\n--- Отчёты ---")
         print("1. Журнал выдач")
         print("2. Инвентарь: нет в наличии / требует ремонта")
+        print("3. Экспорт всего инвентаря в JSON, CSV, XML и YAML")
         print("0. Назад")
         choice = input("Выберите действие: ").strip()
         if choice == "1":
             issue_ui.issue_journal_flow(user)
         elif choice == "2":
             issue_ui.problem_inventory_flow(user)
+        elif choice == "3":
+            inventory_ui.export_inventory_flow(user)
         elif choice == "0":
             break
         else:

@@ -10,6 +10,12 @@ def show_inventory(user) -> None:
 
 
 @safe
+def export_inventory_flow(user) -> None:
+    directory, count = inventory_service.export_inventory(user)
+    print(f"Записей выгружено: {count}. Файлы JSON, CSV, XML и YAML: {directory}")
+
+
+@safe
 def add_inventory_flow(user) -> None:
     print("\n--- Внесение инвентаря ---")
     name = ask_text("Название: ")
