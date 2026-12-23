@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<inventory xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <item>
+    <inventory_id>1</inventory_id>
+    <name>Гантель 5 кг</name>
+    <inventory_number>INV-0001</inventory_number>
+    <quantity>8</quantity>
+    <storage_place>Стеллаж А1</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-09-01 10:00:00</date_added>
+    <note>Пара гантелей считается как 2 шт.</note>
+    <category>
+      <id>1</id>
+      <name>Гантели</name>
+    </category>
+  </item>
+  <item>
+    <inventory_id>2</inventory_id>
+    <name>Гантель 10 кг</name>
+    <inventory_number>INV-0002</inventory_number>
+    <quantity>6</quantity>
+    <storage_place>Стеллаж А1</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-09-01 10:05:00</date_added>
+    <note xsi:nil="true" />
+    <category>
+      <id>1</id>
+      <name>Гантели</name>
+    </category>
+  </item>
+  <item>
+    <inventory_id>3</inventory_id>
+    <name>Штанга олимпийская</name>
+    <inventory_number>INV-0003</inventory_number>
+    <quantity>3</quantity>
+    <storage_place>Зона штанг</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-09-03 12:30:00</date_added>
+    <note>Гриф 20 кг</note>
+    <category>
+      <id>2</id>
+      <name>Штанги</name>
+    </category>
+  </item>
+  <item>
+    <inventory_id>4</inventory_id>
+    <name>Коврик для йоги</name>
+    <inventory_number>INV-0004</inventory_number>
+    <quantity>15</quantity>
+    <storage_place>Стеллаж Б2</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-09-05 09:15:00</date_added>
+    <note xsi:nil="true" />
+    <category>
+      <id>3</id>
+      <name>Коврики</name>
+    </category>
+  </item>
+  <item>
+    <inventory_id>5</inventory_id>
+    <name>Скакалка</name>
+    <inventory_number>INV-0005</inventory_number>
+    <quantity>10</quantity>
+    <storage_place>Стеллаж Б3</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-09-05 09:20:00</date_added>
+    <note xsi:nil="true" />
+    <category>
+      <id>4</id>
+      <name>Скакалки</name>
+    </category>
+  </item>
+  <item>
+    <inventory_id>7</inventory_id>
+    <name>Резинки изометрические</name>
+    <inventory_number>GY-002-009</inventory_number>
+    <quantity>15</quantity>
+    <storage_place>Склад</storage_place>
+    <is_usable>true</is_usable>
+    <date_added>2026-11-05 14:11:19</date_added>
+    <note xsi:nil="true" />
+    <category>
+      <id>4</id>
+      <name>Скакалки</name>
+    </category>
+  </item>
+</inventory>

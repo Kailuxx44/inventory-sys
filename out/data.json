@@ -1,0 +1,86 @@
+[
+  {
+    "inventory_id": 1,
+    "name": "Гантель 5 кг",
+    "inventory_number": "INV-0001",
+    "quantity": 8,
+    "storage_place": "Стеллаж А1",
+    "is_usable": true,
+    "date_added": "2026-09-01 10:00:00",
+    "note": "Пара гантелей считается как 2 шт.",
+    "category": {
+      "id": 1,
+      "name": "Гантели"
+    }
+  },
+  {
+    "inventory_id": 2,
+    "name": "Гантель 10 кг",
+    "inventory_number": "INV-0002",
+    "quantity": 6,
+    "storage_place": "Стеллаж А1",
+    "is_usable": true,
+    "date_added": "2026-09-01 10:05:00",
+    "note": null,
+    "category": {
+      "id": 1,
+      "name": "Гантели"
+    }
+  },
+  {
+    "inventory_id": 3,
+    "name": "Штанга олимпийская",
+    "inventory_number": "INV-0003",
+    "quantity": 3,
+    "storage_place": "Зона штанг",
+    "is_usable": true,
+    "date_added": "2026-09-03 12:30:00",
+    "note": "Гриф 20 кг",
+    "category": {
+      "id": 2,
+      "name": "Штанги"
+    }
+  },
+  {
+    "inventory_id": 4,
+    "name": "Коврик для йоги",
+    "inventory_number": "INV-0004",
+    "quantity": 15,
+    "storage_place": "Стеллаж Б2",
+    "is_usable": true,
+    "date_added": "2026-09-05 09:15:00",
+    "note": null,
+    "category": {
+      "id": 3,
+      "name": "Коврики"
+    }
+  },
+  {
+    "inventory_id": 5,
+    "name": "Скакалка",
+    "inventory_number": "INV-0005",
+    "quantity": 10,
+    "storage_place": "Стеллаж Б3",
+    "is_usable": true,
+    "date_added": "2026-09-05 09:20:00",
+    "note": null,
+    "category": {
+      "id": 4,
+      "name": "Скакалки"
+    }
+  },
+  {
+    "inventory_id": 7,
+    "name": "Резинки изометрические",
+    "inventory_number": "GY-002-009",
+    "quantity": 15,
+    "storage_place": "Склад",
+    "is_usable": true,
+    "date_added": "2026-11-05 14:11:19",
+    "note": null,
+    "category": {
+      "id": 4,
+      "name": "Скакалки"
+    }
+  }
+]
