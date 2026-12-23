@@ -1,6 +1,6 @@
 from config import ADMIN_ROLE_ID, TRAINER_ROLE_ID
 from database.database import init_db
-import auth
+from ui import auth
 from ui.admin_menu import admin_menu
 from ui.trainer_menu import trainer_menu
 

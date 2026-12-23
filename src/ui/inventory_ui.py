@@ -1,5 +1,5 @@
 """Действия с инвентарём: общие для администратора и тренера."""
-from services import category_service, inventory_service
+from services import category_service, export_service, inventory_service
 from ui.console import (ask_default, ask_int, ask_text, ask_yes_no, print_categories,
                         print_inventory, safe)
 
@@ -11,7 +11,7 @@ def show_inventory(user) -> None:
 
 @safe
 def export_inventory_flow(user) -> None:
-    directory, count = inventory_service.export_inventory(user)
+    directory, count = export_service.export_inventory(user)
     print(f"Записей выгружено: {count}. Файлы JSON, CSV, XML и YAML: {directory}")
 
 

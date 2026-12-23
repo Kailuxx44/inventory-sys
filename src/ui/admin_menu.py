@@ -1,6 +1,5 @@
-import auth
 from services import user_service
-from ui import inventory_ui, issue_ui
+from ui import auth, inventory_ui, issue_ui
 from ui.console import print_users, safe
 
 
